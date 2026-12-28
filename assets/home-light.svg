@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1280" height="720" preserveAspectRatio="xMidYMid slice">
   <defs>
     <linearGradient id="hl-bg" x1="0" y1="0" x2="0.18" y2="1">
       <stop offset="0%" stop-color="#F2F7F6"/>
@@ -6,101 +6,106 @@
       <stop offset="100%" stop-color="#D6E8E2"/>
     </linearGradient>
 
-    <!-- Richer Chromatic Atmospheric Washes for Clear Light-Mode Visibility -->
     <radialGradient id="hl-glow-jade" cx="24%" cy="28%" r="58%">
-      <stop offset="0%" stop-color="#69C4B4" stop-opacity="0.44"/>
-      <stop offset="52%" stop-color="#9BDAD0" stop-opacity="0.20"/>
+      <stop offset="0%" stop-color="#69C4B4" stop-opacity="0.42"/>
+      <stop offset="52%" stop-color="#9BDAD0" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#E4F0EC" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="hl-glow-sky" cx="78%" cy="24%" r="56%">
-      <stop offset="0%" stop-color="#83AFE8" stop-opacity="0.38"/>
-      <stop offset="54%" stop-color="#B5CFF2" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#83AFE8" stop-opacity="0.36"/>
+      <stop offset="54%" stop-color="#B5CFF2" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#E4F0EC" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="hl-glow-warm" cx="72%" cy="80%" r="52%">
-      <stop offset="0%" stop-color="#F0B58E" stop-opacity="0.44"/>
-      <stop offset="50%" stop-color="#F6D5BE" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#F0B58E" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#F6D5BE" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#E4F0EC" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Vivid Editorial Silk Ribbons (Celadon, Ice Periwinkle, Warm Champagne) -->
+    <!-- Static Editorial Silk Folds (Rasterized Once — Zero Per-Frame Path Repaint) -->
     <linearGradient id="hl-silk-1" x1="0" y1="0" x2="1" y2="0.6">
       <stop offset="0%" stop-color="#5EBBA9" stop-opacity="0"/>
-      <stop offset="28%" stop-color="#5EBBA9" stop-opacity="0.46"/>
-      <stop offset="58%" stop-color="#8BD6C9" stop-opacity="0.34"/>
-      <stop offset="84%" stop-color="#7BA8E4" stop-opacity="0.32"/>
+      <stop offset="28%" stop-color="#5EBBA9" stop-opacity="0.44"/>
+      <stop offset="58%" stop-color="#8BD6C9" stop-opacity="0.32"/>
+      <stop offset="84%" stop-color="#7BA8E4" stop-opacity="0.30"/>
       <stop offset="100%" stop-color="#5EBBA9" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="hl-silk-2" x1="1" y1="0" x2="0" y2="0.7">
       <stop offset="0%" stop-color="#7CA8E6" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#7CA8E6" stop-opacity="0.40"/>
-      <stop offset="62%" stop-color="#F0B790" stop-opacity="0.36"/>
+      <stop offset="30%" stop-color="#7CA8E6" stop-opacity="0.38"/>
+      <stop offset="62%" stop-color="#F0B790" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#7CA8E6" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="hl-silk-3" x1="0" y1="0.2" x2="1" y2="0.8">
       <stop offset="0%" stop-color="#F0B38A" stop-opacity="0"/>
-      <stop offset="36%" stop-color="#F0B38A" stop-opacity="0.42"/>
-      <stop offset="68%" stop-color="#6FC7B6" stop-opacity="0.30"/>
+      <stop offset="36%" stop-color="#F0B38A" stop-opacity="0.40"/>
+      <stop offset="68%" stop-color="#6FC7B6" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#F0B38A" stop-opacity="0"/>
     </linearGradient>
-
-    <!-- Crisp Luminous Pearl Caustic Crests -->
     <linearGradient id="hl-crest-pearl" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.92"/>
-      <stop offset="65%" stop-color="#FFFDF8" stop-opacity="0.88"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="65%" stop-color="#FFFDF8" stop-opacity="0.86"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="hl-crest-mint" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.86"/>
-      <stop offset="70%" stop-color="#E8FFF9" stop-opacity="0.76"/>
+
+    <!-- Vivid Localized Chromatic & Pearl Shimmer Orbs (Clearly Visible Motion, Ultra-Low CPU) -->
+    <radialGradient id="hl-orb-jade" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#48B8A4" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#7AD2C2" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7AD2C2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hl-orb-warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2A472" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#F6C6A4" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F6C6A4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hl-orb-pearl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
+    </radialGradient>
   </defs>
 
   <style>
-    /* Native 60Hz/120Hz/144Hz GPU-composited silk flow (10-14s clearly visible motion) */
-    .aura-a  { will-change: transform, opacity; animation: auraA 13s ease-in-out infinite alternate; }
-    .aura-b  { will-change: transform, opacity; animation: auraB 15s ease-in-out infinite alternate; }
-    .silk-1  { will-change: transform, opacity; animation: wave1 11s ease-in-out infinite alternate; transform-origin: 960px 540px; }
-    .silk-2  { will-change: transform, opacity; animation: wave2 13s ease-in-out infinite alternate; transform-origin: 960px 540px; }
-    .silk-3  { will-change: transform, opacity; animation: wave3 14s ease-in-out infinite alternate; transform-origin: 960px 540px; }
-    .crest-1 { will-change: transform, opacity; animation: crest1 10s ease-in-out infinite alternate; transform-origin: 960px 540px; }
-    .crest-2 { will-change: transform, opacity; animation: crest2 12s ease-in-out infinite alternate; transform-origin: 960px 540px; }
+    /* Ultra-Low-CPU: Only 3 compact radial circles animate (0 animated paths, 0 animated strokes) */
+    .orb-1 { animation: glide1 13s ease-in-out infinite alternate; }
+    .orb-2 { animation: glide2 15s ease-in-out infinite alternate; }
+    .orb-3 { animation: pulse3 11s ease-in-out infinite alternate; }
 
-    @keyframes auraA  { 0% { transform: translate3d(-135px, -50px, 0) scale(1.00); opacity: .82; } 100% { transform: translate3d(150px, 58px, 0) scale(1.10); opacity: 1; } }
-    @keyframes auraB  { 0% { transform: translate3d(120px, 45px, 0) scale(1.06); opacity: .94; } 100% { transform: translate3d(-140px, -55px, 0) scale(.96); opacity: .72; } }
-    @keyframes wave1  { 0% { transform: translate3d(-260px, 40px, 0) scaleY(0.93) rotate(-1.8deg); opacity: .85; } 100% { transform: translate3d(280px, -46px, 0) scaleY(1.09) rotate(1.9deg); opacity: 1; } }
-    @keyframes wave2  { 0% { transform: translate3d(250px, -42px, 0) scaleY(1.07) rotate(1.6deg); opacity: .80; } 100% { transform: translate3d(-270px, 48px, 0) scaleY(0.91) rotate(-1.8deg); opacity: .98; } }
-    @keyframes wave3  { 0% { transform: translate3d(-210px, -30px, 0) scaleY(0.95); opacity: .78; } 100% { transform: translate3d(230px, 38px, 0) scaleY(1.10); opacity: .98; } }
-    @keyframes crest1 { 0% { transform: translate3d(-300px, 32px, 0) rotate(-1.4deg); opacity: .68; } 50% { opacity: 1; } 100% { transform: translate3d(310px, -36px, 0) rotate(1.5deg); opacity: .74; } }
-    @keyframes crest2 { 0% { transform: translate3d(280px, -28px, 0) rotate(1.4deg); opacity: .70; } 50% { opacity: 1; } 100% { transform: translate3d(-290px, 34px, 0) rotate(-1.2deg); opacity: .64; } }
+    @keyframes glide1 {
+      0%   { transform: translate(-120px, 30px); opacity: 0.55; }
+      100% { transform: translate(130px, -34px); opacity: 1.00; }
+    }
+    @keyframes glide2 {
+      0%   { transform: translate(110px, -28px); opacity: 0.96; }
+      100% { transform: translate(-115px, 30px); opacity: 0.50; }
+    }
+    @keyframes pulse3 {
+      0%   { opacity: 0.38; }
+      100% { opacity: 0.96; }
+    }
 
     @media (prefers-reduced-motion: reduce) {
-      .aura-a, .aura-b, .silk-1, .silk-2, .silk-3, .crest-1, .crest-2 { animation: none !important; }
+      .orb-1, .orb-2, .orb-3 { animation: none !important; }
     }
   </style>
 
-  <!-- Pearl Alabaster Base & Chromatic Silk Washes -->
+  <!-- 100% Static Vivid Alabaster Silk Canvas -->
   <rect width="1920" height="1080" fill="url(#hl-bg)"/>
-  <g class="aura-a">
-    <rect width="1920" height="1080" fill="url(#hl-glow-jade)"/>
-    <rect width="1920" height="1080" fill="url(#hl-glow-warm)"/>
-  </g>
-  <g class="aura-b">
-    <rect width="1920" height="1080" fill="url(#hl-glow-sky)"/>
-  </g>
+  <rect width="1920" height="1080" fill="url(#hl-glow-jade)"/>
+  <rect width="1920" height="1080" fill="url(#hl-glow-warm)"/>
+  <rect width="1920" height="1080" fill="url(#hl-glow-sky)"/>
 
-  <!-- Layered Sweeping Organic Silk Folds -->
-  <path class="silk-1" d="M-520 760 C-40 460, 480 340, 1020 520 C1520 685, 1980 420, 2480 220 L2480 780 C1960 980, 1420 960, 880 780 C360 605, -80 860, -520 1060 Z" fill="url(#hl-silk-1)"/>
-  <path class="silk-2" d="M-480 280 C60 80, 620 420, 1180 240 C1680 80, 2060 220, 2460 110 L2460 560 C1960 720, 1480 440, 940 600 C420 755, -20 520, -480 680 Z" fill="url(#hl-silk-2)"/>
-  <path class="silk-3" d="M-460 920 C120 700, 680 640, 1260 780 C1740 895, 2120 700, 2480 560 L2480 1080 C1960 1180, 1440 1120, 920 980 C400 840, -40 1040, -460 1180 Z" fill="url(#hl-silk-3)"/>
+  <path d="M-200 760 C180 470, 620 350, 1080 520 C1520 680, 1860 430, 2140 240 L2140 780 C1720 960, 1280 950, 840 780 C400 610, 40 850, -200 1040 Z" fill="url(#hl-silk-1)"/>
+  <path d="M-180 280 C240 90, 720 420, 1200 245 C1640 85, 1940 215, 2140 120 L2140 550 C1720 700, 1340 440, 880 595 C440 745, 60 520, -180 670 Z" fill="url(#hl-silk-2)"/>
+  <path d="M-160 920 C260 710, 740 650, 1260 785 C1680 895, 1960 710, 2140 580 L2140 1080 L-160 1080 Z" fill="url(#hl-silk-3)"/>
 
-  <!-- Crisp Luminous Pearl Caustic Crests -->
-  <path class="crest-1" d="M-420 720 C80 450, 560 365, 1080 535 C1540 685, 1980 455, 2400 280" fill="none" stroke="url(#hl-crest-pearl)" stroke-width="6.5" stroke-linecap="round"/>
-  <path class="crest-1" d="M-420 734 C80 464, 560 379, 1080 549 C1540 699, 1980 469, 2400 294" fill="none" stroke="url(#hl-crest-pearl)" stroke-width="24" stroke-linecap="round" opacity="0.34"/>
+  <path d="M-140 725 C220 465, 640 375, 1100 540 C1520 690, 1840 465, 2080 295" fill="none" stroke="url(#hl-crest-pearl)" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M-120 345 C260 175, 720 445, 1210 290 C1620 160, 1920 265, 2080 185" fill="none" stroke="url(#hl-crest-pearl)" stroke-width="4.5" stroke-linecap="round" opacity="0.85"/>
 
-  <path class="crest-2" d="M-380 340 C140 165, 660 450, 1200 285 C1660 145, 2040 265, 2380 175" fill="none" stroke="url(#hl-crest-mint)" stroke-width="5.5" stroke-linecap="round"/>
-  <path class="crest-2" d="M-380 354 C140 179, 660 464, 1200 299 C1660 159, 2040 279, 2380 189" fill="none" stroke="url(#hl-crest-mint)" stroke-width="20" stroke-linecap="round" opacity="0.30"/>
+  <!-- Vivid Localized Chromatic & Pearl Shimmer Nodes -->
+  <circle class="orb-1" cx="760" cy="490" r="240" fill="url(#hl-orb-jade)"/>
+  <circle class="orb-2" cx="1220" cy="590" r="230" fill="url(#hl-orb-warm)"/>
+  <circle class="orb-3" cx="990" cy="420" r="200" fill="url(#hl-orb-pearl)"/>
 </svg>

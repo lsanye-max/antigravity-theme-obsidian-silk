@@ -1,12 +1,9 @@
-# 幽岚素光 v3.0 (Obsidian Silk & Alabaster Mist) — Antigravity 液态玻璃动态主题
+# 幽岚素光 v3.1 (Obsidian Silk & Alabaster Mist) — Antigravity 极低 CPU 液态玻璃主题
 
-专为 **Google Antigravity App（`v2.42.0+` 桌面端）** 打造的深浅双套光学液态玻璃主题（v3.0 满帧高刷与浅色流光升级）：
+专为 **Google Antigravity App（`v2.42.0+` 桌面端）** 打造的深浅双套光学液态玻璃主题（**v3.1 彻底修复 4K 屏主界面 CPU 飙高问题**）：
 
-- **原生 60Hz / 120Hz / 144Hz 满帧丝滑 + 4K 零马赛克 + 极低内存**：Home 与 Chat 全部升级为**高阶纯矢量 CSS-SVG 多层丝绸光幕**（仅驱动 GPU 合成层 `transform`/`opacity`，零 `feGaussianBlur`、零 JS、单张 `< 7 KB`），直接跑满显示器原生高刷，彻底告别位图低帧率与色带马赛克。
-- **主界面 Home（10–14 秒优雅可见流动）**：
-  - **幽岚 · Dark (`assets/home-dark.svg`)**：黑曜深空底 + 青碧与深靛蓝大跨度交错丝绸光带 + 香槟金/青碧焦散高光脊线。
-  - **素光 · Light (`assets/home-light.svg`)**：珍珠白底 + 显著强化的青瓷碧、冰雾蓝、暖香槟丝绸流光带 + 亮白焦散高光脊线，一眼看清丝绸在优雅流动。
-- **对话界面 Chat（24–32 秒极慢透明底）**：`assets/chat-dark.svg` / `assets/chat-light.svg` 保留丝滑柔和的透明底光影。
+- **彻底告别 99°C 高 CPU 占用**：所有丝绸褶皱 `<path>` 与焦散线条全部改为 **100% 静态矢量**（零每帧路径重算、零粗描边重绘、零全屏 `<rect>` 过绘），内部光栅缓冲锁定为 `1280×720`（较 4K 软光栅减少 9 倍像素填充量，经 GPU 硬件平滑拉伸零马赛克），仅保留 3 个轻量径向光晕 `<circle>` 柔和游动。
+- **额外附带 0% CPU 纯静态 4K 备用壁纸**：`assets/home-dark-static.svg` / `assets/home-light-static.svg`，笔记本续航或极限降温场景可随时切换。
 - **斜杠命令 `/` 浮层菜单高对比度**：所有弹窗、下拉框、`/` 补全与 `@` 提及菜单强制 **94–95% 高不透明度磨砂底** + 明确选中行高亮。
 
 ---

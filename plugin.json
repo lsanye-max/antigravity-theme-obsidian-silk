@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "obsidian-silk-theme",
   "displayName": "Obsidian Silk & Alabaster Mist",
-  "version": "3.0.0",
-  "description": "Paired Dark & Light optical liquid-glass theme for Antigravity App: 60Hz/120Hz/144Hz native-refresh pure vector CSS-SVG silk caustic wallpapers (4K zero-mosaic, < 10 KB each) and 94-95% high-contrast popovers for crisp slash-command menus.",
+  "version": "3.1.0",
+  "description": "Paired Dark & Light optical liquid-glass theme for Antigravity App: ultra-low-CPU SVG silk wallpapers (zero animated paths/strokes, 1280x720 intrinsic raster buffer, localized shimmer orbs + 0% CPU static 4K fallbacks) and 94-95% high-contrast popovers.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "/theme Update ~/.gemini/config/plugins/obsidian-silk-theme from theme-spec.json v3.0.0 (native 60Hz+ pure vector CSS-SVG silk wallpapers for Home & Chat, vivid Light contrast, and 94-95% high-contrast slash-command popovers)",

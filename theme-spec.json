@@ -1,8 +1,8 @@
 {
   "id": "obsidian-silk",
   "name": "幽岚素光 (Obsidian Silk & Alabaster Mist)",
-  "version": "3.0.0",
-  "description": "Apple VisionOS-inspired paired Dark & Light optical liquid-glass theme: 100% pure vector CSS-SVG multi-layer silk caustic wallpapers running at native display refresh rate (60Hz/120Hz/144Hz), 4K zero-mosaic sharpness, ultra-low memory (< 10 KB/file), and 94-95% high-contrast frosted popovers.",
+  "version": "3.1.0",
+  "description": "Apple VisionOS-inspired paired Dark & Light optical liquid-glass theme: ultra-low-CPU SVG silk wallpapers (100% static paths/strokes, 1280x720 intrinsic raster buffer, localized radial glow shimmer, plus 0% CPU static 4K fallbacks) and 94-95% high-contrast frosted popovers.",
   "modes": {
     "dark": {
       "label": "幽岚 · Obsidian Silk",

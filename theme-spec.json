@@ -1,0 +1,70 @@
+{
+  "id": "obsidian-silk",
+  "name": "幽岚素光 (Obsidian Silk & Alabaster Mist)",
+  "version": "1.0.0",
+  "description": "Apple VisionOS-inspired paired Dark & Light optical liquid-glass theme with seamless animated WebP silk-caustic wallpapers and translucent Chat backdrop.",
+  "modes": {
+    "dark": {
+      "label": "幽岚 · Obsidian Silk",
+      "wallpapers": {
+        "home": "assets/home-dark.webp",
+        "chat": "assets/chat-dark.webp"
+      },
+      "colors": {
+        "canvasBase": "#05080D",
+        "sidebarBg": "rgba(8, 12, 18, 0.48)",
+        "cardBg": "rgba(12, 18, 26, 0.44)",
+        "elevatedBg": "rgba(16, 24, 34, 0.56)",
+        "userBubbleBg": "rgba(24, 46, 54, 0.58)",
+        "codeBg": "rgba(6, 10, 16, 0.72)",
+        "composerBg": "rgba(11, 17, 25, 0.58)",
+        "border": "rgba(255, 255, 255, 0.11)",
+        "rimHighlight": "rgba(255, 255, 255, 0.36)",
+        "foreground": "#EEF5F3",
+        "mutedForeground": "#A7C4BE",
+        "accent": "#7CEAD0",
+        "accentWarm": "#E8C78E"
+      },
+      "prism": {
+        "keyword": "#D2B6FF",
+        "string": "#7CEAD0",
+        "function": "#8AC8FF",
+        "comment": "#7EA39C",
+        "number": "#E8C78E",
+        "type": "#7AE0EA",
+        "operator": "#C8E0DA"
+      }
+    },
+    "light": {
+      "label": "素光 · Alabaster Mist",
+      "wallpapers": {
+        "home": "assets/home-light.webp",
+        "chat": "assets/chat-light.webp"
+      },
+      "colors": {
+        "canvasBase": "#EDF3F1",
+        "sidebarBg": "rgba(250, 252, 251, 0.52)",
+        "cardBg": "rgba(255, 255, 255, 0.50)",
+        "elevatedBg": "rgba(255, 255, 255, 0.64)",
+        "userBubbleBg": "rgba(232, 245, 241, 0.66)",
+        "codeBg": "rgba(246, 250, 248, 0.78)",
+        "composerBg": "rgba(255, 255, 255, 0.66)",
+        "border": "rgba(18, 42, 36, 0.09)",
+        "rimHighlight": "rgba(255, 255, 255, 0.96)",
+        "foreground": "#101E1A",
+        "mutedForeground": "#3B5950",
+        "accent": "#186454",
+        "accentWarm": "#9E6A3A"
+      },
+      "prism": {
+        "keyword": "#73348A",
+        "string": "#166248",
+        "function": "#185382",
+        "comment": "#4B6A61",
+        "number": "#984A18",
+        "type": "#0E626B",
+        "operator": "#2B4B43"
+      }
+    }
+  }
+}

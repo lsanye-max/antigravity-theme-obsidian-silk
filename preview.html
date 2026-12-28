@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>幽岚素光 · 光学液态玻璃主题预览</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .stage {
+      --g-sidebar: rgba(8, 12, 18, var(--glass-s, 0.44));
+      --g-surface: rgba(12, 18, 26, var(--glass-c, 0.40));
+      --g-elevated: rgba(16, 24, 34, var(--glass-e, 0.52));
+      --g-user: rgba(24, 46, 54, var(--glass-u, 0.54));
+      --g-code: rgba(6, 10, 16, var(--glass-k, 0.68));
+      --g-composer: rgba(11, 17, 25, var(--glass-p, 0.54));
+      --g-border: rgba(255, 255, 255, 0.11);
+      --g-border-strong: rgba(255, 255, 255, 0.22);
+      --g-rim-top: rgba(255, 255, 255, 0.36);
+      --g-rim-inner: rgba(255, 255, 255, 0.06);
+      --g-shadow: 0 28px 64px -20px rgba(0, 0, 0, 0.72),
+                  inset 0 0.5px 0 0 var(--g-rim-top),
+                  inset 0 0 0 0.5px var(--g-rim-inner);
+      --fg-1: #EEF5F3;
+      --fg-2: rgba(214, 232, 228, 0.68);
+      --fg-3: rgba(190, 214, 210, 0.46);
+      --accent: #7CEAD0;
+      --accent-soft: rgba(124, 234, 208, 0.14);
+      --accent-ink: #041316;
+      --gold: #E8C78E;
+      --p-kw: #D2B6FF;
+      --p-str: #7CEAD0;
+      --p-fn: #8AC8FF;
+      --p-cmt: rgba(174, 204, 198, 0.56);
+      --p-num: #E8C78E;
+      --p-type: #7AE0EA;
+      --p-op: rgba(220, 236, 232, 0.78);
+      --spot-color: rgba(160, 240, 224, 0.16);
+      background: #05080D;
+      color: var(--fg-1);
+    }
+
+    .stage[data-mode="light"] {
+      --g-sidebar: rgba(250, 252, 251, var(--glass-s, 0.48));
+      --g-surface: rgba(255, 255, 255, var(--glass-c, 0.46));
+      --g-elevated: rgba(255, 255, 255, var(--glass-e, 0.60));
+      --g-user: rgba(232, 245, 241, var(--glass-u, 0.62));
+      --g-code: rgba(246, 250, 248, var(--glass-k, 0.74));
+      --g-composer: rgba(255, 255, 255, var(--glass-p, 0.62));
+      --g-border: rgba(18, 42, 36, 0.09);
+      --g-border-strong: rgba(18, 42, 36, 0.16);
+      --g-rim-top: rgba(255, 255, 255, 0.96);
+      --g-rim-inner: rgba(255, 255, 255, 0.42);
+      --g-shadow: 0 24px 56px -18px rgba(18, 46, 40, 0.16),
+                  inset 0 0.5px 0 0 var(--g-rim-top),
+                  inset 0 0 0 0.5px var(--g-rim-inner);
+      --fg-1: #101E1A;
+      --fg-2: rgba(24, 48, 42, 0.68);
+      --fg-3: rgba(34, 62, 55, 0.48);
+      --accent: #186454;
+      --accent-soft: rgba(24, 100, 84, 0.10);
+      --accent-ink: #FFFFFF;
+      --gold: #9E6A3A;
+      --p-kw: #73348A;
+      --p-str: #166248;
+      --p-fn: #185382;
+      --p-cmt: rgba(58, 86, 78, 0.68);
+      --p-num: #984A18;
+      --p-type: #0E626B;
+      --p-op: rgba(28, 52, 46, 0.76);
+      --spot-color: rgba(255, 255, 255, 0.65);
+      background: #EDF3F1;
+      color: var(--fg-1);
+    }
+
+    /* Optical Liquid Glass (Apple VisionOS / macOS crystal fidelity) */
+    .crystal {
+      position: relative;
+      background: var(--g-surface);
+      backdrop-filter: blur(36px) saturate(180%);
+      -webkit-backdrop-filter: blur(36px) saturate(180%);
+      border: 0.5px solid var(--g-border);
+      box-shadow: var(--g-shadow);
+      overflow: hidden;
+    }
+    .crystal-elevated {
+      position: relative;
+      background: var(--g-elevated);
+      backdrop-filter: blur(40px) saturate(185%);
+      -webkit-backdrop-filter: blur(40px) saturate(185%);
+      border: 0.5px solid var(--g-border-strong);
+      box-shadow: var(--g-shadow);
+      overflow: hidden;
+    }
+    .crystal-sidebar {
+      background: var(--g-sidebar);
+      backdrop-filter: blur(38px) saturate(175%);
+      -webkit-backdrop-filter: blur(38px) saturate(175%);
+      border-color: var(--g-border);
+    }
+    .crystal-user {
+      background: var(--g-user);
+      backdrop-filter: blur(32px) saturate(170%);
+      -webkit-backdrop-filter: blur(32px) saturate(170%);
+      border: 0.5px solid var(--g-border-strong);
+      box-shadow: var(--g-shadow);
+    }
+    .crystal-code {
+      background: var(--g-code);
+      backdrop-filter: blur(28px) saturate(160%);
+      -webkit-backdrop-filter: blur(28px) saturate(160%);
+      border: 0.5px solid var(--g-border);
+    }
+    .crystal-composer {
+      background: var(--g-composer);
+      backdrop-filter: blur(42px) saturate(190%);
+      -webkit-backdrop-filter: blur(42px) saturate(190%);
+      border: 0.5px solid var(--g-border-strong);
+      box-shadow: var(--g-shadow);
+    }
+
+    /* Subtle tactile frosted micro-grain (rendered once as static tile) */
+    .crystal::before, .crystal-elevated::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='64' height='64' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Pointer-reactive optical refraction highlight on interactive cards */
+    .refract-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+    }
+    .refract-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), var(--spot-color), transparent 72%);
+    }
+    .refract-card:hover {
+      transform: translateY(-1.5px);
+      border-color: var(--g-border-strong);
+    }
+    .refract-card:hover::after {
+      opacity: 1;
+    }
+
+    /* Smooth fallback gradient if WebGL2 is unavailable */
+    .fallback-silk {
+      background:
+        radial-gradient(60% 50% at 22% 28%, rgba(62, 184, 166, 0.26), transparent 70%),
+        radial-gradient(50% 45% at 78% 72%, rgba(232, 199, 142, 0.14), transparent 70%),
+        linear-gradient(160deg, #05080D 0%, #0C1822 55%, #071018 100%);
+    }
+    .stage[data-mode="light"] .fallback-silk {
+      background:
+        radial-gradient(60% 50% at 24% 25%, rgba(126, 202, 184, 0.26), transparent 70%),
+        radial-gradient(50% 45% at 78% 76%, rgba(244, 218, 198, 0.34), transparent 70%),
+        linear-gradient(160deg, #F5F8F7 0%, #E6F0EC 55%, #DCEAE4 100%);
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-3 sm:p-5 m-0">
+  <div class="max-w-6xl mx-auto space-y-3.5">
+    <!-- Minimal Control Strip -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div>
+          <div class="text-sm font-semibold tracking-tight text-[var(--foreground)]">幽岚素光 · Optical Silk &amp; Liquid Glass</div>
+          <div class="text-xs text-[var(--muted-foreground)]">WebGL2 丝绸焦散光场（0.5× 半分辨率 · 30fps · 失焦休眠）+ 物理级液态磨砂玻璃</div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5 text-xs">
+        <div class="inline-flex rounded-lg border border-[var(--border)] p-0.5">
+          <button id="btn-dark" type="button" class="px-3 py-1.5 rounded-md font-medium transition">幽岚 · Dark</button>
+          <button id="btn-light" type="button" class="px-3 py-1.5 rounded-md font-medium transition">素光 · Light</button>
+        </div>
+        <div class="inline-flex rounded-lg border border-[var(--border)] p-0.5">
+          <button id="btn-home" type="button" class="px-3 py-1.5 rounded-md font-medium transition">主界面</button>
+          <button id="btn-chat" type="button" class="px-3 py-1.5 rounded-md font-medium transition">对话透明底</button>
+        </div>
+        <label class="flex items-center gap-2 text-[var(--muted-foreground)] pl-1">
+          <span>通透度</span>
+          <input id="slider-glass" type="range" min="28" max="76" value="44" class="accent-[var(--primary)] w-24" />
+          <span id="val-glass" class="font-mono tabular-nums text-[var(--foreground)] w-8">44%</span>
+        </label>
+        <label class="inline-flex items-center gap-1.5 cursor-pointer text-[var(--muted-foreground)]">
+          <input id="toggle-motion" type="checkbox" class="accent-[var(--primary)] rounded" />
+          <span>静止</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Antigravity Window Frame -->
+    <div id="stage" data-mode="dark" class="stage fallback-silk relative rounded-2xl overflow-hidden border border-[var(--border)] shadow-2xl" style="min-height: 640px;">
+      <!-- Ultra-lightweight WebGL2 Fluid Silk & Caustic Shader -->
+      <canvas id="gl-canvas" class="absolute inset-0 w-full h-full pointer-events-none select-none"></canvas>
+
+      <!-- App Layout -->
+      <div class="relative z-10 flex flex-col md:flex-row min-h-[640px]">
+        <!-- Sidebar -->
+        <aside class="crystal-sidebar w-full md:w-60 shrink-0 border-b md:border-b-0 md:border-r p-4 flex flex-col justify-between gap-4">
+          <div class="space-y-4">
+            <!-- Brand Header -->
+            <div class="flex items-center justify-between px-1">
+              <div class="flex items-center gap-2.5">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color: var(--accent);">
+                  <path d="M12 3L20 19H4L12 3Z" stroke-linejoin="round"/>
+                  <path d="M8.5 14H15.5" stroke-linecap="round"/>
+                </svg>
+                <span class="text-sm font-medium tracking-tight">Antigravity</span>
+              </div>
+              <span class="text-[11px] font-mono tracking-wider uppercase" style="color: var(--fg-3);">2.42</span>
+            </div>
+
+            <!-- New Thread -->
+            <button id="btn-new" type="button" class="refract-card crystal-elevated w-full rounded-xl px-3 py-2 text-xs font-medium flex items-center justify-between transition">
+              <span class="flex items-center gap-2">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+                <span>新建对话</span>
+              </span>
+              <span class="font-mono text-[11px]" style="color: var(--fg-3);">⌘N</span>
+            </button>
+
+            <!-- Conversations -->
+            <div class="space-y-1 text-xs">
+              <div class="px-2 py-1 text-[11px] font-medium tracking-wide uppercase" style="color: var(--fg-3);">Sessions</div>
+              <button type="button" onclick="setView('chat')" class="w-full text-left px-2.5 py-2 rounded-xl font-medium transition" style="background: var(--accent-soft); color: var(--fg-1); border: 0.5px solid var(--g-border);">
+                光学液态玻璃主题架构
+              </button>
+              <button type="button" onclick="setView('chat')" class="w-full text-left px-2.5 py-2 rounded-xl transition hover:opacity-100 opacity-75" style="color: var(--fg-2);">
+                渲染管线内存优化分析
+              </button>
+              <button type="button" onclick="setView('chat')" class="w-full text-left px-2.5 py-2 rounded-xl transition hover:opacity-100 opacity-75" style="color: var(--fg-2);">
+                Design Tokens 对比度审计
+              </button>
+            </div>
+          </div>
+
+          <!-- Subtle Telemetry Footer -->
+          <div class="pt-3 border-t space-y-1.5 text-[11px] font-mono" style="border-color: var(--g-border); color: var(--fg-3);">
+            <div class="flex items-center justify-between">
+              <span>SHADER</span>
+              <span id="shader-status" style="color: var(--accent);">WEBGL2 · 0.5×</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span>BUDGET</span>
+              <span style="color: var(--fg-2);">30fps · ~2.4 MB</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="flex-1 flex flex-col justify-between p-5 sm:p-8 min-w-0">
+          <!-- HOME VIEW -->
+          <section id="view-home" class="flex-1 flex flex-col items-center justify-center max-w-2xl mx-auto w-full py-6 space-y-7">
+            <div class="text-center space-y-3">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-mono tracking-wide crystal" style="color: var(--fg-2);">
+                <span class="w-1.5 h-1.5 rounded-full" style="background: var(--accent);"></span>
+                <span id="mode-label">OBSIDIAN SILK · 幽岚</span>
+              </div>
+              <h1 class="text-2xl sm:text-4xl font-medium tracking-tight leading-tight">
+                静谧流动的光学界面
+              </h1>
+              <p class="text-xs sm:text-sm max-w-md mx-auto leading-relaxed" style="color: var(--fg-2);">
+                流体丝绸焦散光场在深层缓慢呼吸，高折射磨砂玻璃承载前景操作。切入对话时，光场无缝柔和下沉为透明底。
+              </p>
+            </div>
+
+            <!-- Refined 3-Column Optical Glass Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full">
+              <button type="button" onclick="setView('chat')" class="refract-card crystal rounded-2xl p-4 text-left space-y-2.5">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="color: var(--accent);">
+                  <circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18" opacity="0.45"/>
+                </svg>
+                <div class="space-y-1">
+                  <div class="text-xs font-medium">流体丝绸焦散</div>
+                  <div class="text-[11px] leading-relaxed" style="color: var(--fg-2);">GPU 实时计算连续光影褶皱，彻底告别生硬贴片与圆点。</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="setView('chat')" class="refract-card crystal rounded-2xl p-4 text-left space-y-2.5">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="color: var(--gold);">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 9h18" opacity="0.45"/>
+                </svg>
+                <div class="space-y-1">
+                  <div class="text-xs font-medium">0.5px 光学玻璃</div>
+                  <div class="text-[11px] leading-relaxed" style="color: var(--fg-2);">高饱和折射模糊、微粒磨砂与指针边缘微光，克制而通透。</div>
+                </div>
+              </button>
+
+              <button type="button" onclick="setView('chat')" class="refract-card crystal rounded-2xl p-4 text-left space-y-2.5">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="color: var(--accent);">
+                  <path d="M4 12h16M12 4v16" stroke-linecap="round" opacity="0.35"/><circle cx="12" cy="12" r="4"/>
+                </svg>
+                <div class="space-y-1">
+                  <div class="text-xs font-medium">对话无感透明底</div>
+                  <div class="text-[11px] leading-relaxed" style="color: var(--fg-2);">进入会话后着色器平滑降噪降速，长文与代码始终锐利清晰。</div>
+                </div>
+              </button>
+            </div>
+          </section>
+
+          <!-- CHAT VIEW -->
+          <section id="view-chat" class="hidden flex-1 max-w-3xl mx-auto w-full space-y-4 py-1">
+            <!-- User Message -->
+            <div class="flex justify-end">
+              <div class="crystal-user rounded-2xl rounded-tr-sm px-4 py-3 max-w-xl text-sm leading-relaxed">
+                切入对话后，底层的流体丝绸光影还在缓慢呼吸，同时文字和代码块的对比度依然很舒服。
+              </div>
+            </div>
+
+            <!-- Assistant Message -->
+            <div class="crystal-elevated rounded-2xl p-5 space-y-3.5 text-sm">
+              <div class="flex items-center justify-between text-xs" style="color: var(--fg-3);">
+                <span class="font-medium tracking-tight" style="color: var(--fg-1);">Antigravity</span>
+                <span class="font-mono text-[11px]">CHAT TRANSPARENCY · ACTIVE</span>
+              </div>
+              <p class="leading-relaxed" style="color: var(--fg-2);">
+                着色器在对话态自动将 <code class="font-mono text-xs px-1.5 py-0.5 rounded" style="background: var(--g-code); color: var(--accent);">uChatMix</code> 从 <code class="font-mono text-xs px-1 py-0.5 rounded" style="background: var(--g-code);">0.0</code> 平滑插值到 <code class="font-mono text-xs px-1 py-0.5 rounded" style="background: var(--g-code);">1.0</code>，收束高光对比并放慢流速，使整块画布成为静谧的动态透明底：
+              </p>
+
+              <!-- Code Block -->
+              <div class="crystal-code rounded-xl overflow-hidden">
+                <div class="px-3.5 py-2 text-[11px] font-mono border-b flex items-center justify-between" style="border-color: var(--g-border); color: var(--fg-3);">
+                  <span>silk-caustics.frag</span>
+                  <span>GLSL ES 3.00 · ~60 LOC</span>
+                </div>
+                <pre class="p-4 text-xs font-mono overflow-x-auto leading-relaxed"><code><span style="color: var(--p-cmt);">// 双层域扭曲丝绸光幕 + 焦散高光脊线，0.5x 半分辨率渲染</span>
+<span style="color: var(--p-kw);">vec2</span> q = <span style="color: var(--p-kw);">vec2</span>(<span style="color: var(--p-fn);">fbm</span>(p + t * <span style="color: var(--p-num);">0.08</span>), <span style="color: var(--p-fn);">fbm</span>(p + <span style="color: var(--p-kw);">vec2</span>(<span style="color: var(--p-num);">5.2</span>, <span style="color: var(--p-num);">1.3</span>) - t * <span style="color: var(--p-num);">0.06</span>));
+<span style="color: var(--p-kw);">float</span> f = <span style="color: var(--p-fn);">fbm</span>(p + <span style="color: var(--p-num);">2.6</span> * q + uPointer * <span style="color: var(--p-num);">0.18</span>);
+<span style="color: var(--p-kw);">float</span> caustic = <span style="color: var(--p-fn);">pow</span>(<span style="color: var(--p-fn);">clamp</span>(<span style="color: var(--p-num);">1.0</span> - <span style="color: var(--p-fn);">abs</span>(f - <span style="color: var(--p-num);">0.52</span>) * <span style="color: var(--p-num);">4.8</span>, <span style="color: var(--p-num);">0.0</span>, <span style="color: var(--p-num);">1.0</span>), <span style="color: var(--p-num);">3.0</span>);
+<span style="color: var(--p-kw);">vec3</span> col = <span style="color: var(--p-fn);">mix</span>(base, silk, f) + goldRim * caustic * <span style="color: var(--p-fn);">mix</span>(<span style="color: var(--p-num);">0.42</span>, <span style="color: var(--p-num);">0.18</span>, uChatMix);</code></pre>
+              </div>
+            </div>
+          </section>
+
+          <!-- Composer Dock -->
+          <div class="max-w-3xl mx-auto w-full pt-4">
+            <div class="crystal-composer rounded-2xl px-4 py-3 flex items-center justify-between gap-3">
+              <span class="text-xs sm:text-sm truncate" style="color: var(--fg-3);">输入消息，或切换上方「幽岚 / 素光」与「主界面 / 对话透明底」...</span>
+              <button type="button" onclick="setView(state.view === 'home' ? 'chat' : 'home')" class="text-xs font-medium px-3.5 py-1.5 rounded-xl shrink-0 transition" style="background: var(--accent); color: var(--accent-ink);">
+                发送
+              </button>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      mode: 'dark',
+      view: 'home',
+      glass: 44,
+      reduced: false,
+      targetLight: 0.0,
+      curLight: 0.0,
+      targetChat: 0.0,
+      curChat: 0.0,
+      px: 0.5, py: 0.5,
+      tx: 0.5, ty: 0.5
+    };
+
+    const stage = document.getElementById('stage');
+    const canvas = document.getElementById('gl-canvas');
+    const viewHome = document.getElementById('view-home');
+    const viewChat = document.getElementById('view-chat');
+    const btnDark = document.getElementById('btn-dark');
+    const btnLight = document.getElementById('btn-light');
+    const btnHome = document.getElementById('btn-home');
+    const btnChat = document.getElementById('btn-chat');
+    const sliderGlass = document.getElementById('slider-glass');
+    const valGlass = document.getElementById('val-glass');
+    const toggleMotion = document.getElementById('toggle-motion');
+    const modeLabel = document.getElementById('mode-label');
+    const shaderStatus = document.getElementById('shader-status');
+
+    function styleBtn(btn, active) {
+      btn.style.background = active ? 'var(--primary)' : 'transparent';
+      btn.style.color = active ? 'var(--primary-foreground)' : 'var(--muted-foreground)';
+    }
+
+    function setView(v) {
+      state.view = v;
+      state.targetChat = v === 'chat' ? 1.0 : 0.0;
+      renderUI();
+    }
+
+    function renderUI() {
+      stage.dataset.mode = state.mode;
+      const g = state.glass / 100;
+      stage.style.setProperty('--glass-c', g.toFixed(2));
+      stage.style.setProperty('--glass-s', Math.min(0.85, g + 0.04).toFixed(2));
+      stage.style.setProperty('--glass-e', Math.min(0.88, g + 0.12).toFixed(2));
+      stage.style.setProperty('--glass-u', Math.min(0.88, g + 0.14).toFixed(2));
+      stage.style.setProperty('--glass-p', Math.min(0.90, g + 0.14).toFixed(2));
+      stage.style.setProperty('--glass-k', Math.min(0.92, g + 0.28).toFixed(2));
+
+      viewHome.classList.toggle('hidden', state.view !== 'home');
+      viewChat.classList.toggle('hidden', state.view !== 'chat');
+      styleBtn(btnDark, state.mode === 'dark');
+      styleBtn(btnLight, state.mode === 'light');
+      styleBtn(btnHome, state.view === 'home');
+      styleBtn(btnChat, state.view === 'chat');
+      valGlass.textContent = `${state.glass}%`;
+      modeLabel.textContent = state.mode === 'dark' ? 'OBSIDIAN SILK · 幽岚' : 'ALABASTER MIST · 素光';
+    }
+
+    // Pointer tracking for subtle optical glass rim glow & shader refraction parallax
+    stage.addEventListener('pointermove', (e) => {
+      const rect = stage.getBoundingClientRect();
+      state.tx = (e.clientX - rect.left) / Math.max(1, rect.width);
+      state.ty = 1.0 - (e.clientY - rect.top) / Math.max(1, rect.height);
+    });
+    document.querySelectorAll('.refract-card').forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
+      });
+    });
+
+    btnDark.addEventListener('click', () => { state.mode = 'dark'; state.targetLight = 0.0; renderUI(); });
+    btnLight.addEventListener('click', () => { state.mode = 'light'; state.targetLight = 1.0; renderUI(); });
+    btnHome.addEventListener('click', () => setView('home'));
+    btnChat.addEventListener('click', () => setView('chat'));
+    document.getElementById('btn-new').addEventListener('click', () => setView(state.view === 'home' ? 'chat' : 'home'));
+    sliderGlass.addEventListener('input', (e) => { state.glass = Number(e.target.value); renderUI(); });
+    toggleMotion.addEventListener('change', (e) => { state.reduced = e.target.checked; if (!state.reduced) startLoop(); });
+
+    // --- Ultra-Lightweight WebGL2 Silk Caustic Fluid Shader ---
+    const gl = canvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'low-power' });
+    let program = null, uRes, uTime, uLight, uChat, uPtr;
+
+    if (gl) {
+      const vsSrc = `#version 300 es
+        in vec2 aPos;
+        void main() { gl_Position = vec4(aPos, 0.0, 1.0); }
+      `;
+      const fsSrc = `#version 300 es
+        precision mediump float;
+        uniform vec2 uRes;
+        uniform float uTime;
+        uniform float uLight;
+        uniform float uChat;
+        uniform vec2 uPtr;
+        out vec4 fragColor;
+
+        float hash(vec2 p) {
+          p = fract(p * vec2(123.34, 456.21));
+          p += dot(p, p + 45.32);
+          return fract(p.x * p.y);
+        }
+
+        float noise(vec2 p) {
+          vec2 i = floor(p);
+          vec2 f = fract(p);
+          f = f * f * (3.0 - 2.0 * f);
+          float a = hash(i);
+          float b = hash(i + vec2(1.0, 0.0));
+          float c = hash(i + vec2(0.0, 1.0));
+          float d = hash(i + vec2(1.0, 1.0));
+          return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+        }
+
+        float fbm(vec2 p) {
+          float v = 0.0;
+          float a = 0.5;
+          mat2 rot = mat2(0.80, -0.60, 0.60, 0.80);
+          for (int i = 0; i < 4; i++) {
+            v += a * noise(p);
+            p = rot * p * 1.92 + vec2(1.7, 9.2);
+            a *= 0.5;
+          }
+          return v;
+        }
+
+        void main() {
+          vec2 uv = gl_FragCoord.xy / uRes;
+          vec2 aspect = vec2(uRes.x / uRes.y, 1.0);
+          vec2 p = (uv - 0.5) * aspect * 1.85;
+
+          float t = uTime * mix(0.22, 0.12, uChat);
+          vec2 ptr = (uPtr - 0.5) * aspect;
+
+          // Domain-warped organic silk folds
+          vec2 q = vec2(
+            fbm(p + vec2(t * 0.35, -t * 0.20)),
+            fbm(p + vec2(4.2, 1.7) - vec2(t * 0.25, t * 0.30))
+          );
+          vec2 r = vec2(
+            fbm(p + 2.1 * q + vec2(1.7, 9.2) + t * 0.18 + ptr * 0.25),
+            fbm(p + 2.1 * q + vec2(8.3, 2.8) - t * 0.14 - ptr * 0.20)
+          );
+          float f = fbm(p + 2.3 * r);
+
+          // Razor-soft optical caustic ridges along fold inflection points
+          float ridge1 = pow(clamp(1.0 - abs(f - 0.50) * 5.2, 0.0, 1.0), 3.0);
+          float ridge2 = pow(clamp(1.0 - abs(r.x - 0.52) * 4.5, 0.0, 1.0), 3.2);
+          float ptrGlow = exp(-length((uv - uPtr) * aspect) * 2.6);
+
+          // Dark Palette: Obsidian, Glacial Teal, Deep Sapphire, Champagne Gold Caustics
+          vec3 dBase = vec3(0.022, 0.036, 0.056);
+          vec3 dMid  = vec3(0.055, 0.155, 0.195);
+          vec3 dSilk = vec3(0.160, 0.420, 0.410);
+          vec3 dSap  = vec3(0.110, 0.180, 0.340);
+          vec3 dGold = vec3(0.920, 0.780, 0.550);
+
+          vec3 darkCol = mix(dBase, dMid, smoothstep(0.18, 0.78, f));
+          darkCol = mix(darkCol, dSap, smoothstep(0.30, 0.85, q.y) * 0.52);
+          darkCol = mix(darkCol, dSilk, smoothstep(0.45, 0.88, r.y) * mix(0.62, 0.36, uChat));
+          darkCol += dSilk * ridge2 * mix(0.42, 0.20, uChat);
+          darkCol += dGold * ridge1 * mix(0.36, 0.14, uChat);
+          darkCol += vec3(0.28, 0.62, 0.58) * ptrGlow * mix(0.16, 0.07, uChat);
+
+          // Subtle optical dust glints (procedural, zero extra geometry)
+          vec2 gUV = uv * vec2(18.0, 10.0) + vec2(t * 0.15, -t * 0.08);
+          vec2 gId = floor(gUV);
+          vec2 gF = fract(gUV) - 0.5;
+          float rnd = hash(gId);
+          float star = smoothstep(0.11, 0.0, length(gF - (vec2(rnd, fract(rnd * 17.3)) - 0.5) * 0.55));
+          float twinkle = 0.5 + 0.5 * sin(uTime * (0.9 + rnd * 1.4) + rnd * 6.28);
+          darkCol += mix(vec3(0.55, 0.94, 0.84), dGold, step(0.5, rnd)) * star * twinkle * step(0.76, rnd) * mix(0.38, 0.18, uChat);
+
+          // Light Palette: Warm Pearl Alabaster, Celadon Silk, Champagne Morning Refraction
+          vec3 lBase = vec3(0.945, 0.968, 0.960);
+          vec3 lCel  = vec3(0.760, 0.880, 0.850);
+          vec3 lWarm = vec3(0.960, 0.885, 0.840);
+          vec3 lSpec = vec3(1.000, 0.996, 0.985);
+
+          vec3 lightCol = mix(lBase, lCel, smoothstep(0.25, 0.82, f) * mix(0.78, 0.48, uChat));
+          lightCol = mix(lightCol, lWarm, smoothstep(0.35, 0.88, q.x) * mix(0.52, 0.28, uChat));
+          lightCol = mix(lightCol, lSpec, clamp(ridge1 * 0.65 + ridge2 * 0.45, 0.0, 1.0) * mix(0.85, 0.48, uChat));
+          lightCol += vec3(0.04, 0.05, 0.04) * ptrGlow;
+
+          vec3 col = mix(darkCol, lightCol, uLight);
+
+          // Gentle cinematic vignette
+          float vig = smoothstep(1.35, 0.25, length((uv - 0.5) * aspect));
+          col *= mix(0.82 + 0.18 * vig, 0.96 + 0.04 * vig, uLight);
+
+          fragColor = vec4(col, 1.0);
+        }
+      `;
+
+      function compile(type, src) {
+        const s = gl.createShader(type);
+        gl.shaderSource(s, src);
+        gl.compileShader(s);
+        return s;
+      }
+      program = gl.createProgram();
+      gl.attachShader(program, compile(gl.VERTEX_SHADER, vsSrc));
+      gl.attachShader(program, compile(gl.FRAGMENT_SHADER, fsSrc));
+      gl.linkProgram(program);
+      gl.useProgram(program);
+
+      const buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, -1,1, 1,-1, 1,1]), gl.STATIC_DRAW);
+      const loc = gl.getAttribLocation(program, 'aPos');
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+      uRes = gl.getUniformLocation(program, 'uRes');
+      uTime = gl.getUniformLocation(program, 'uTime');
+      uLight = gl.getUniformLocation(program, 'uLight');
+      uChat = gl.getUniformLocation(program, 'uChat');
+      uPtr = gl.getUniformLocation(program, 'uPtr');
+    } else {
+      shaderStatus.textContent = 'CSS FALLBACK';
+    }
+
+    function resize() {
+      if (!gl) return;
+      const rect = stage.getBoundingClientRect();
+      // 0.5x resolution keeps GPU memory < 2.5 MB while GPU bilinear upscaling makes silk ultra-smooth
+      canvas.width = Math.max(320, Math.round(rect.width * 0.5));
+      canvas.height = Math.max(200, Math.round(rect.height * 0.5));
+      gl.viewport(0, 0, canvas.width, canvas.height);
+    }
+
+    let rafId = null, lastMs = 0, simTime = 12.0;
+    function tick(now) {
+      if (!gl || document.hidden) { rafId = null; return; }
+      if (!state.reduced) rafId = requestAnimationFrame(tick);
+      else rafId = null;
+
+      if (now - lastMs < 33 && !state.reduced) return; // 30fps cap
+      const dt = Math.min(0.05, (now - lastMs) / 1000 || 0.033);
+      lastMs = now;
+      if (!state.reduced) simTime += dt;
+
+      // Smoothly interpolate mode, chat transparency, and pointer
+      state.curLight += (state.targetLight - state.curLight) * 0.12;
+      state.curChat += (state.targetChat - state.curChat) * 0.12;
+      state.px += (state.tx - state.px) * 0.08;
+      state.py += (state.ty - state.py) * 0.08;
+
+      gl.uniform2f(uRes, canvas.width, canvas.height);
+      gl.uniform1f(uTime, simTime);
+      gl.uniform1f(uLight, state.curLight);
+      gl.uniform1f(uChat, state.curChat);
+      gl.uniform2f(uPtr, state.px, state.py);
+      gl.drawArrays(gl.TRIANGLES, 0, 6);
+    }
+
+    function startLoop() {
+      if (gl && !rafId) rafId = requestAnimationFrame(tick);
+    }
+
+    window.addEventListener('resize', () => { resize(); if (state.reduced) tick(performance.now()); });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && !state.reduced) startLoop(); });
+
+    resize();
+    renderUI();
+    startLoop();
+  </script>
+</body>
+</html>

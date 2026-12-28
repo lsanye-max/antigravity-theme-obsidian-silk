@@ -1,75 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
   <defs>
-    <linearGradient id="cl-base" x1="0" y1="0" x2="0.14" y2="1">
-      <stop offset="0%" stop-color="#F5F8F7"/>
-      <stop offset="54%" stop-color="#EBF3F0"/>
-      <stop offset="100%" stop-color="#E1ECE8"/>
+    <linearGradient id="cl-base" x1="0" y1="0" x2="0.16" y2="1">
+      <stop offset="0%" stop-color="#F4F8F7"/>
+      <stop offset="54%" stop-color="#E8F2EF"/>
+      <stop offset="100%" stop-color="#DCEBE6"/>
     </linearGradient>
-    <radialGradient id="cl-celadon" cx="20%" cy="24%" r="58%">
-      <stop offset="0%" stop-color="#B8DBD2" stop-opacity="0.38"/>
-      <stop offset="52%" stop-color="#D4EAE4" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#EBF3F0" stop-opacity="0"/>
+    <radialGradient id="cl-jade" cx="20%" cy="24%" r="58%">
+      <stop offset="0%" stop-color="#6FC7B6" stop-opacity="0.30"/>
+      <stop offset="52%" stop-color="#A8DFD4" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#E8F2EF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cl-warm" cx="82%" cy="76%" r="54%">
-      <stop offset="0%" stop-color="#F5DFD1" stop-opacity="0.40"/>
-      <stop offset="55%" stop-color="#F7ECE4" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#EBF3F0" stop-opacity="0"/>
+    <radialGradient id="cl-sky" cx="80%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="#8AB4EA" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#BDD4F4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#E8F2EF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cl-pearl" cx="78%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
-      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#EBF3F0" stop-opacity="0"/>
+    <radialGradient id="cl-warm" cx="76%" cy="80%" r="52%">
+      <stop offset="0%" stop-color="#F2BC97" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#F7DEC9" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E8F2EF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cl-ribbon-a" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="cl-ribbon-a" x1="0" y1="0" x2="1" y2="0.7">
+      <stop offset="0%" stop-color="#68C2B0" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#68C2B0" stop-opacity="0.24"/>
+      <stop offset="68%" stop-color="#88B4EA" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#68C2B0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cl-ribbon-b" x1="1" y1="0" x2="0" y2="0.8">
+      <stop offset="0%" stop-color="#F0B790" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#F0B790" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F0B790" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cl-crest" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="46%" stop-color="#FFFFFF" stop-opacity="0.44"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.72"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="cl-ribbon-b" x1="1" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C2E0D7" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C2E0D7" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#C2E0D7" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <style>
-    .silk-a { will-change: transform, opacity; animation: silkDriftA 28s ease-in-out infinite alternate; }
-    .silk-b { will-change: transform, opacity; animation: silkDriftB 34s ease-in-out infinite alternate; }
-    .fold-a { will-change: transform, opacity; animation: foldBreathA 26s ease-in-out infinite alternate; }
-    .fold-b { will-change: transform, opacity; animation: foldBreathB 32s ease-in-out infinite alternate; }
+    .silk-a { will-change: transform, opacity; animation: silkDriftA 24s ease-in-out infinite alternate; }
+    .silk-b { will-change: transform, opacity; animation: silkDriftB 30s ease-in-out infinite alternate; }
+    .fold-a { will-change: transform, opacity; animation: foldBreathA 22s ease-in-out infinite alternate; transform-origin: 960px 540px; }
+    .fold-b { will-change: transform, opacity; animation: foldBreathB 28s ease-in-out infinite alternate; transform-origin: 960px 540px; }
 
-    @keyframes silkDriftA {
-      0%   { transform: translate3d(-40px, -16px, 0) scale(1.00); opacity: 0.84; }
-      100% { transform: translate3d(44px, 22px, 0) scale(1.05); opacity: 1.00; }
-    }
-    @keyframes silkDriftB {
-      0%   { transform: translate3d(34px, 18px, 0) scale(1.04); opacity: 0.90; }
-      100% { transform: translate3d(-40px, -20px, 0) scale(0.98); opacity: 0.74; }
-    }
-    @keyframes foldBreathA {
-      0%   { transform: translate3d(-28px, 10px, 0); opacity: 0.68; }
-      100% { transform: translate3d(34px, -12px, 0); opacity: 1.00; }
-    }
-    @keyframes foldBreathB {
-      0%   { transform: translate3d(26px, -10px, 0); opacity: 0.90; }
-      100% { transform: translate3d(-30px, 14px, 0); opacity: 0.62; }
-    }
+    @keyframes silkDriftA  { 0% { transform: translate3d(-85px, -30px, 0) scale(1.00); opacity: .84; } 100% { transform: translate3d(95px, 38px, 0) scale(1.06); opacity: 1; } }
+    @keyframes silkDriftB  { 0% { transform: translate3d(78px, 32px, 0) scale(1.04); opacity: .90; } 100% { transform: translate3d(-88px, -36px, 0) scale(.98); opacity: .74; } }
+    @keyframes foldBreathA { 0% { transform: translate3d(-150px, 24px, 0) rotate(-1deg); opacity: .76; } 100% { transform: translate3d(165px, -28px, 0) rotate(1.1deg); opacity: 1; } }
+    @keyframes foldBreathB { 0% { transform: translate3d(140px, -22px, 0) rotate(1deg); opacity: .92; } 100% { transform: translate3d(-155px, 26px, 0) rotate(-1deg); opacity: .70; } }
 
     @media (prefers-reduced-motion: reduce) {
       .silk-a, .silk-b, .fold-a, .fold-b { animation: none !important; }
     }
   </style>
 
-  <!-- 4K-Crisp Vector Alabaster Silk Field (Zero Pixelation) -->
+  <!-- 4K-Crisp Vector Alabaster Silk Chat Backdrop (Clearly Visible, Calm 24-30s Pace) -->
   <rect width="1920" height="1080" fill="url(#cl-base)"/>
   <g class="silk-a">
-    <rect width="1920" height="1080" fill="url(#cl-celadon)"/>
-    <rect width="1920" height="1080" fill="url(#cl-pearl)"/>
-  </g>
-  <g class="silk-b">
+    <rect width="1920" height="1080" fill="url(#cl-jade)"/>
     <rect width="1920" height="1080" fill="url(#cl-warm)"/>
   </g>
+  <g class="silk-b">
+    <rect width="1920" height="1080" fill="url(#cl-sky)"/>
+  </g>
 
-  <path class="fold-a" d="M-180 760 C280 540, 740 420, 1220 560 C1540 650, 1820 500, 2120 320 L2120 740 C1760 880, 1340 940, 880 820 C440 700, 120 860, -180 980 Z" fill="url(#cl-ribbon-a)"/>
-  <path class="fold-b" d="M-160 320 C340 160, 820 380, 1340 240 C1660 155, 1900 220, 2100 140 L2100 500 C1720 620, 1260 440, 760 560 C340 660, 80 540, -160 620 Z" fill="url(#cl-ribbon-b)"/>
+  <path class="fold-a" d="M-360 760 C160 520, 680 410, 1200 560 C1580 670, 1920 490, 2300 310 L2300 760 C1860 920, 1380 950, 880 820 C420 700, 40 870, -360 1000 Z" fill="url(#cl-ribbon-a)"/>
+  <path class="fold-b" d="M-320 310 C220 150, 780 390, 1320 240 C1680 140, 1980 220, 2280 130 L2280 510 C1840 640, 1320 440, 780 570 C320 680, 20 530, -320 630 Z" fill="url(#cl-ribbon-b)"/>
+  <path class="fold-a" d="M-300 730 C180 500, 680 410, 1180 555 C1560 665, 1900 495, 2240 330" fill="none" stroke="url(#cl-crest)" stroke-width="5" stroke-linecap="round"/>
 </svg>

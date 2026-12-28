@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "obsidian-silk-theme",
   "displayName": "Obsidian Silk & Alabaster Mist",
-  "version": "2.0.0",
-  "description": "Paired Dark & Light optical liquid-glass theme for Antigravity App: 1920x1080 dithered 10.8s silk-caustic Home WebP wallpapers, 4K-crisp pure vector Chat SVG backdrops, and 94-95% high-contrast popovers for crystal-clear slash-command menus.",
+  "version": "3.0.0",
+  "description": "Paired Dark & Light optical liquid-glass theme for Antigravity App: 60Hz/120Hz/144Hz native-refresh pure vector CSS-SVG silk caustic wallpapers (4K zero-mosaic, < 10 KB each) and 94-95% high-contrast popovers for crisp slash-command menus.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "/theme Update ~/.gemini/config/plugins/obsidian-silk-theme from theme-spec.json v2.0 (1080p HD Home WebP, 4K vector Chat SVG, and 94-95% high-contrast slash-command popovers)",
+    "/theme Update ~/.gemini/config/plugins/obsidian-silk-theme from theme-spec.json v3.0.0 (native 60Hz+ pure vector CSS-SVG silk wallpapers for Home & Chat, vivid Light contrast, and 94-95% high-contrast slash-command popovers)",
     "Fine-tune the Chat translucent glass opacity for Obsidian Silk & Alabaster Mist"
   ],
   "license": "MIT",
-  "keywords": ["theme", "liquid-glass", "dark", "light", "wallpaper", "webp", "svg", "low-memory"]
+  "keywords": ["theme", "liquid-glass", "dark", "light", "wallpaper", "svg", "60hz", "low-memory"]
 }

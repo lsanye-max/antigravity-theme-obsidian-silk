@@ -1,13 +1,13 @@
 {
   "id": "obsidian-silk",
   "name": "幽岚素光 (Obsidian Silk & Alabaster Mist)",
-  "version": "2.0.0",
-  "description": "Apple VisionOS-inspired paired Dark & Light optical liquid-glass theme: 1920x1080 dithered 10.8s animated WebP Home silk caustics, 4K-crisp 28s pure vector CSS-SVG Chat backdrops, and 94-95% high-contrast frosted popovers for crisp slash-command menus.",
+  "version": "3.0.0",
+  "description": "Apple VisionOS-inspired paired Dark & Light optical liquid-glass theme: 100% pure vector CSS-SVG multi-layer silk caustic wallpapers running at native display refresh rate (60Hz/120Hz/144Hz), 4K zero-mosaic sharpness, ultra-low memory (< 10 KB/file), and 94-95% high-contrast frosted popovers.",
   "modes": {
     "dark": {
       "label": "幽岚 · Obsidian Silk",
       "wallpapers": {
-        "home": "assets/home-dark.webp",
+        "home": "assets/home-dark.svg",
         "chat": "assets/chat-dark.svg"
       },
       "colors": {
@@ -48,11 +48,11 @@
     "light": {
       "label": "素光 · Alabaster Mist",
       "wallpapers": {
-        "home": "assets/home-light.webp",
+        "home": "assets/home-light.svg",
         "chat": "assets/chat-light.svg"
       },
       "colors": {
-        "canvasBase": "#EDF3F1",
+        "canvasBase": "#E8F2EF",
         "sidebarBg": "rgba(250, 252, 251, 0.58)",
         "cardBg": "rgba(255, 255, 255, 0.58)",
         "elevatedBg": "rgba(255, 255, 255, 0.72)",

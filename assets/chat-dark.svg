@@ -1,67 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
   <defs>
-    <linearGradient id="cd-base" x1="0" y1="0" x2="0.12" y2="1">
+    <linearGradient id="cd-base" x1="0" y1="0" x2="0.14" y2="1">
       <stop offset="0%" stop-color="#05090F"/>
       <stop offset="52%" stop-color="#0A1520"/>
       <stop offset="100%" stop-color="#0F1F2D"/>
     </linearGradient>
     <radialGradient id="cd-teal" cx="22%" cy="24%" r="58%">
-      <stop offset="0%" stop-color="#1E6B6B" stop-opacity="0.34"/>
-      <stop offset="48%" stop-color="#113C46" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#1E7372" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#113F49" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#0A1520" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cd-sapphire" cx="80%" cy="28%" r="54%">
-      <stop offset="0%" stop-color="#223E70" stop-opacity="0.28"/>
-      <stop offset="55%" stop-color="#132342" stop-opacity="0.10"/>
+    <radialGradient id="cd-sapphire" cx="80%" cy="26%" r="54%">
+      <stop offset="0%" stop-color="#25447D" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#132547" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#0A1520" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="cd-gold" cx="76%" cy="80%" r="50%">
-      <stop offset="0%" stop-color="#E8C78E" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#E8C78E" stop-opacity="0.15"/>
       <stop offset="45%" stop-color="#7D6848" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0A1520" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cd-ribbon-a" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="cd-ribbon-a" x1="0" y1="0" x2="1" y2="0.8">
       <stop offset="0%" stop-color="#5FD4BC" stop-opacity="0"/>
-      <stop offset="42%" stop-color="#5FD4BC" stop-opacity="0.09"/>
-      <stop offset="62%" stop-color="#E8C78E" stop-opacity="0.07"/>
+      <stop offset="42%" stop-color="#4CCBB2" stop-opacity="0.12"/>
+      <stop offset="66%" stop-color="#E8C78E" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#5FD4BC" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="cd-ribbon-b" x1="1" y1="0" x2="0" y2="1">
+    <linearGradient id="cd-ribbon-b" x1="1" y1="0" x2="0" y2="0.8">
       <stop offset="0%" stop-color="#7DA6F5" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#4ECBB5" stop-opacity="0.07"/>
+      <stop offset="50%" stop-color="#48C9B2" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#7DA6F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cd-crest" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F0CF95" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#F0CF95" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F0CF95" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <style>
-    .silk-a { will-change: transform, opacity; animation: silkDriftA 28s ease-in-out infinite alternate; }
-    .silk-b { will-change: transform, opacity; animation: silkDriftB 34s ease-in-out infinite alternate; }
-    .fold-a { will-change: transform, opacity; animation: foldBreathA 26s ease-in-out infinite alternate; }
-    .fold-b { will-change: transform, opacity; animation: foldBreathB 32s ease-in-out infinite alternate; }
+    .silk-a { will-change: transform, opacity; animation: silkDriftA 26s ease-in-out infinite alternate; }
+    .silk-b { will-change: transform, opacity; animation: silkDriftB 32s ease-in-out infinite alternate; }
+    .fold-a { will-change: transform, opacity; animation: foldBreathA 24s ease-in-out infinite alternate; transform-origin: 960px 540px; }
+    .fold-b { will-change: transform, opacity; animation: foldBreathB 30s ease-in-out infinite alternate; transform-origin: 960px 540px; }
 
-    @keyframes silkDriftA {
-      0%   { transform: translate3d(-42px, -18px, 0) scale(1.00); opacity: 0.82; }
-      100% { transform: translate3d(48px, 24px, 0) scale(1.06); opacity: 1.00; }
-    }
-    @keyframes silkDriftB {
-      0%   { transform: translate3d(38px, 20px, 0) scale(1.04); opacity: 0.88; }
-      100% { transform: translate3d(-44px, -22px, 0) scale(0.98); opacity: 0.72; }
-    }
-    @keyframes foldBreathA {
-      0%   { transform: translate3d(-30px, 12px, 0); opacity: 0.65; }
-      100% { transform: translate3d(36px, -14px, 0); opacity: 1.00; }
-    }
-    @keyframes foldBreathB {
-      0%   { transform: translate3d(28px, -10px, 0); opacity: 0.90; }
-      100% { transform: translate3d(-32px, 16px, 0); opacity: 0.60; }
-    }
+    @keyframes silkDriftA  { 0% { transform: translate3d(-75px, -28px, 0) scale(1.00); opacity: .82; } 100% { transform: translate3d(85px, 34px, 0) scale(1.06); opacity: 1; } }
+    @keyframes silkDriftB  { 0% { transform: translate3d(70px, 28px, 0) scale(1.04); opacity: .88; } 100% { transform: translate3d(-80px, -32px, 0) scale(.98); opacity: .72; } }
+    @keyframes foldBreathA { 0% { transform: translate3d(-140px, 20px, 0) rotate(-0.8deg); opacity: .72; } 100% { transform: translate3d(150px, -24px, 0) rotate(0.9deg); opacity: 1; } }
+    @keyframes foldBreathB { 0% { transform: translate3d(130px, -18px, 0) rotate(0.8deg); opacity: .90; } 100% { transform: translate3d(-140px, 22px, 0) rotate(-0.8deg); opacity: .66; } }
 
     @media (prefers-reduced-motion: reduce) {
       .silk-a, .silk-b, .fold-a, .fold-b { animation: none !important; }
     }
   </style>
 
-  <!-- 4K-Crisp Vector Silk Field (Zero Pixelation, Zero Banding) -->
+  <!-- 4K-Crisp Vector Obsidian Silk Chat Backdrop (Calm 24-32s 60Hz+ Pace) -->
   <rect width="1920" height="1080" fill="url(#cd-base)"/>
   <g class="silk-a">
     <rect width="1920" height="1080" fill="url(#cd-teal)"/>
@@ -71,7 +64,7 @@
     <rect width="1920" height="1080" fill="url(#cd-sapphire)"/>
   </g>
 
-  <!-- Sweeping Ultra-Soft Silk Folds -->
-  <path class="fold-a" d="M-180 760 C280 540, 740 420, 1220 560 C1540 650, 1820 500, 2120 320 L2120 740 C1760 880, 1340 940, 880 820 C440 700, 120 860, -180 980 Z" fill="url(#cd-ribbon-a)"/>
-  <path class="fold-b" d="M-160 320 C340 160, 820 380, 1340 240 C1660 155, 1900 220, 2100 140 L2100 500 C1720 620, 1260 440, 760 560 C340 660, 80 540, -160 620 Z" fill="url(#cd-ribbon-b)"/>
+  <path class="fold-a" d="M-360 760 C160 520, 680 410, 1200 560 C1580 670, 1920 490, 2300 310 L2300 760 C1860 920, 1380 950, 880 820 C420 700, 40 870, -360 1000 Z" fill="url(#cd-ribbon-a)"/>
+  <path class="fold-b" d="M-320 310 C220 150, 780 390, 1320 240 C1680 140, 1980 220, 2280 130 L2280 510 C1840 640, 1320 440, 780 570 C320 680, 20 530, -320 630 Z" fill="url(#cd-ribbon-b)"/>
+  <path class="fold-a" d="M-300 730 C180 500, 680 410, 1180 555 C1560 665, 1900 495, 2240 330" fill="none" stroke="url(#cd-crest)" stroke-width="4" stroke-linecap="round"/>
 </svg>

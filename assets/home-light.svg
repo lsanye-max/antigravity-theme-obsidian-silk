@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1280" height="720" preserveAspectRatio="xMidYMid slice">
   <defs>
-    <linearGradient id="hl-bg" x1="0" y1="0" x2="0.18" y2="1">
-      <stop offset="0%" stop-color="#F2F7F6"/>
-      <stop offset="52%" stop-color="#E4F0EC"/>
-      <stop offset="100%" stop-color="#D6E8E2"/>
+    <!-- Pearlescent Alabaster Mica Base -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#F4F8F7"/>
+      <stop offset="55%" stop-color="#EBF3F0"/>
+      <stop offset="100%" stop-color="#E8F2EF"/>
     </linearGradient>
 
     <radialGradient id="hl-glow-jade" cx="24%" cy="28%" r="58%">

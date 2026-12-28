@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1280" height="720" preserveAspectRatio="xMidYMid slice">
   <defs>
-    <linearGradient id="hd-bg" x1="0" y1="0" x2="0.18" y2="1">
-      <stop offset="0%" stop-color="#04080E"/>
-      <stop offset="52%" stop-color="#08131E"/>
-      <stop offset="100%" stop-color="#0D1E2E"/>
+    <!-- Velvety Obsidian Canvas -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#04070C"/>
+      <stop offset="55%" stop-color="#060B12"/>
+      <stop offset="100%" stop-color="#05080D"/>
     </linearGradient>
 
     <radialGradient id="hd-glow-teal" cx="26%" cy="30%" r="58%">

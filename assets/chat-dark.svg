@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1280" height="720" preserveAspectRatio="xMidYMid slice">
   <defs>
-    <linearGradient id="cd-base" x1="0" y1="0" x2="0.14" y2="1">
-      <stop offset="0%" stop-color="#05090F"/>
-      <stop offset="52%" stop-color="#0A1520"/>
-      <stop offset="100%" stop-color="#0F1F2D"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0%" stop-color="#05080D"/>
+      <stop offset="55%" stop-color="#070D14"/>
+      <stop offset="100%" stop-color="#05090F"/>
     </linearGradient>
     <radialGradient id="cd-teal" cx="22%" cy="24%" r="58%">
       <stop offset="0%" stop-color="#1E7372" stop-opacity="0.32"/>

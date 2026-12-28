@@ -1,19 +1,16 @@
-# 幽岚素光 (Obsidian Silk & Alabaster Mist) — Antigravity 液态玻璃动态主题
+# 幽岚素光 v2.0 (Obsidian Silk & Alabaster Mist) — Antigravity 液态玻璃动态主题
 
-专为 **Google Antigravity App（`v2.42.0+` 桌面端）** 打造的深浅双套光学液态玻璃主题：
-- **光学丝绸焦散壁纸**：由 WebGL2 流体焦散着色器烘焙为 4 张**无缝循环超轻量动态 WebP**（`640×360` GPU 双线性平滑缩放，极低内存与 CPU 占用）。
-- **深浅双套**：
-  - **幽岚 · Obsidian Silk（Dark）**：黑曜深空底 + 青碧丝绸光幕 + 香槟金焦散高光脊线。
-  - **素光 · Alabaster Mist（Light）**：珠光云母白 + 青瓷薄雾 + 暖香槟晨光折射。
-- **对话全局透明底**：对话态自动切换低对比度柔和壁纸（`chat-dark.webp` / `chat-light.webp`），搭配高折射磨砂玻璃气泡与代码块（WCAG AA 对比度达标）。
+专为 **Google Antigravity App（`v2.42.0+` 桌面端）** 打造的深浅双套光学液态玻璃主题（v2.0 全面画质与可读性升级）：
+
+- **主界面 Home — 1080p 高清无马赛克 + 10.8 秒舒缓流动**：`assets/home-dark.webp` / `assets/home-light.webp` 升级为 **`1920×1080 / q=94`** + 亚像素防色带抖动（dither），在 4K 屏下同样细腻顺滑、彻底消除暗部 8×8 马赛克与色带，去掉细碎星点，保留纯粹丝滑的流体丝绸焦散光影。
+- **对话界面 Chat — 4K 无限清晰零马赛克**：`assets/chat-dark.svg` / `assets/chat-light.svg` 改为纯矢量高阶 CSS-SVG 极慢光幕（`< 4 KB`，26–34 秒极慢呼吸），任何高分屏下绝对零马赛克、不占内存。
+- **斜杠命令 `/` 与所有浮层菜单高对比度**：所有弹窗、下拉框、`/` 斜杠命令补全与 `@` 提及菜单均采用 **94–95% 高不透明度磨砂底** + 明确选中行高亮，彻底杜绝文字穿透看不清。
 
 ---
 
-## 在任意电脑（当前电脑 / 家里电脑）上安装与应用
+## 在任意电脑上安装与应用
 
-### 第一步：拉取主题插件到本地 Antigravity 插件目录
-
-在终端（macOS / Linux）或 PowerShell（Windows）中运行：
+### 首次安装（克隆到本地插件目录）
 
 ```bash
 # macOS / Linux
@@ -25,26 +22,22 @@ git clone https://github.com/lsanye-max/antigravity-theme-obsidian-silk.git ~/.g
 git clone https://github.com/lsanye-max/antigravity-theme-obsidian-silk.git "$HOME\.gemini\config\plugins\obsidian-silk-theme"
 ```
 
-> 以后如果在云端更新了主题，在任意一台电脑上进入该目录执行 `git pull` 即可自动热重载同步。
+### 已有旧版本？直接一键拉取 v2.0 更新
 
-### 第二步：在本地 Antigravity App 中一键绑定并应用
-
-打开本地桌面端 **Antigravity App（`v2.42.0+`）**，在对话框中发送以下 `/theme` 指令（它会自动读取你刚克隆到本地的 `theme-spec.json` 和 4 张无缝动态 `.webp` 壁纸，生成匹配当前 App 版本的 `themes/` 配置）：
-
-```text
-/theme Configure the existing plugin at ~/.gemini/config/plugins/obsidian-silk-theme using its theme-spec.json and bundled seamless animated WebP wallpapers (assets/home-dark.webp, assets/chat-dark.webp, assets/home-light.webp, assets/chat-light.webp). Create paired Dark ("Obsidian Silk") and Light ("Alabaster Mist") themes with translucent optical liquid-glass surfaces for sidebar, chat bubbles, code blocks, and composer so the animated wallpaper remains softly visible across the entire Chat view while preserving WCAG AA contrast.
+```bash
+# macOS / Linux
+git -C ~/.gemini/config/plugins/obsidian-silk-theme pull
 ```
 
-完成后：
-1. 点击对话中返回的插件卡片（或进入 **Plugins > Installed > Obsidian Silk & Alabaster Mist**），点击 **Apply**。
-2. 随时可在 **Settings > Appearance > Preset** 中切换深浅预设或恢复默认主题。
+```powershell
+# Windows (PowerShell)
+git -C "$HOME\.gemini\config\plugins\obsidian-silk-theme" pull
+```
 
----
+### 在本机桌面端 Antigravity App（**Local 本地对话**）中运行以下 `/theme` 指令生效
 
-## 文件说明
+```text
+/theme Update the existing plugin at ~/.gemini/config/plugins/obsidian-silk-theme using its updated theme-spec.json (v2.0.0). Use assets/home-dark.webp for Dark Home and assets/chat-dark.svg for Dark Chat; use assets/home-light.webp for Light Home and assets/chat-light.svg for Light Chat. Keep sidebar, chat bubbles, code blocks, and composer as refined translucent liquid glass, AND critically enforce high-opacity frosted surfaces (94% dark rgba(11,18,27,0.94) with #F2F8F6 text and rgba(124,234,208,0.18) active highlight; 95% light rgba(252,254,253,0.95) with #0F1F1B text and rgba(24,100,84,0.14) active highlight) for ALL floating popovers, dropdowns, tooltips, slash-command (/) autocomplete menus, and @ mention menus so command text is always razor-sharp and never bleeds through.
+```
 
-- `assets/home-dark.webp` / `assets/chat-dark.webp` — 幽岚（深色）主界面与对话透明底无缝动态壁纸
-- `assets/home-light.webp` / `assets/chat-light.webp` — 素光（浅色）主界面与对话透明底无缝动态壁纸
-- `theme-spec.json` — 深浅双套液态玻璃与 Prism 语法高亮色值规范
-- `preview.html` — 本地浏览器可直接双击打开的 WebGL2 实时光学预览页
-- `plugin.json` — Antigravity 标准插件清单
+完成后点击插件卡片上的 **Apply**（或在 **Settings > Appearance > Preset** 中重新选择 **Obsidian Silk** / **Alabaster Mist**）即可立即生效。
